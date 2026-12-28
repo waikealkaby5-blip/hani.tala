@@ -1,0 +1,9 @@
+@import "tailwindcss";
+@theme{--color-ink:#151412;--color-gold:#c9a96e;--color-ivory:#f3eee2;--color-silver:#b9bcc0;--font-sans:Vazirmatn,Tahoma,sans-serif;--font-display:"Markazi Text",serif}
+body{@apply bg-ink text-ivory font-sans leading-8}
+h1,h2{@apply font-display leading-tight}
+h2{@apply text-4xl mb-6}
+section{@apply max-w-5xl mx-auto px-5 py-14}
+.btn{@apply inline-block border border-gold px-5 py-2 text-gold transition-colors hover:bg-gold hover:text-ink focus-visible:outline-2 cursor-pointer}
+.field{@apply bg-ink border border-silver/40 px-3 py-2}
+.stamp{clip-path:polygon(50% 0,93% 25%,93% 75%,50% 100%,7% 75%,7% 25%)}
